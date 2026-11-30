@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid opdracht</title>
+    <style>
+
+body{
+    gap: 20px;
+}
+
+.container {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+  grid-auto-rows: 1fr;
+  gap: 5px 5px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "header header header"
+    "Navigatie Projecten Projecten"
+    "Navigatie Projecten Projecten"
+    "Navigatie Projecten Projecten"
+    "Footer Footer Footer";
+    margin: 0%;
+}
+
+.Navigatie { 
+    grid-area: Navigatie;
+    background-color: darkblue;
+    border: solid black 1px;
+    border-radius: 25px;
+    color: white;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.Footer { 
+    grid-area: Footer;
+    background-color: gray;
+    border: solid black 1px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.header { 
+    grid-area: header;
+    background-color: blueviolet;
+    border: solid black 1px;
+    border-radius: 25px;
+    color: white;
+    
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-left: 20px;
+}
+
+.img{
+    width: 80px;
+    height: auto;
+}
+
+.tekst{
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    margin-bottom: 0%;
+}
+
+.Projecten { 
+    grid-area: Projecten;
+    background-color: white;
+    flex-direction: column;
+    border: solid black 1px;
+    border-radius: 25px;
+    display: flex;
+    padding-left: 20px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-right: 20px;
+    gap: 8px;
+}
+
+.card1{
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 0;
+    border-left: black solid 3px;
+    border-radius: 25px;
+    height: fit-content;
+    width: fit-content;
+    padding-left: 5px;
+    padding-right: px;
+    background-color: gainsboro;
+}
+
+.card2{
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 0;
+    border-left: black solid 3px;
+    border-radius: 25px;
+    height: fit-content;
+    width: fit-content;
+    padding-left: 5px;
+    padding-right: px;
+    background-color: gainsboro;
+}
+
+.card3{
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 0;
+    border-left: black solid 3px;
+    border-radius: 25px;
+    height: fit-content;
+    width: fit-content;
+    padding-left: 5px;
+    padding-right: px;
+    background-color: gainsboro;
+}
+
+.card4{
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 0;
+    border-left: black solid 3px;
+    border-radius: 25px;
+    height: fit-content;
+    width: fit-content;
+    padding-left: 5px;
+    padding-right: px;
+    background-color: gainsboro;
+}
+
+.top{
+display: flex;
+gap: 50px;
+}
+
+.bottom{
+ display: flex;
+ gap: 50px;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="Navigatie">
+    <h3>Navigatie</h3>
+    <hr>
+    <p>over mij</p>
+    <hr>
+    <p>Projecten</p>
+    <hr>
+    <p>vaardigheden</p>
+    <hr>
+    <p>contact</p>
+  </div>
+  <div class="Footer"> © J.Vader 2026 - HTML / CSS Tutorial - ROC </div>
+  <div class="Projecten"> 
+     <h2>Mijn Projecten</h2>
+    
+<div class="top">
+     <div class="card1">
+    <p>Website ROC</p>
+    <p>HTML & CSS — Hoofdstuk 1–8</p>
+    </div>
+    <div class="card2">
+    <p>Flexbox Gallery</p>
+    <p>Responsive foto-galerij</p>
+    </div>
+</div>
+
+<div class="bottom">
+    <div class="card3">
+    <p>Grid Portfolio</p>
+    <p>Dit project!</p>
+    </div>
+    <div class="card4">
+    <p>Coming soon...</p>
+    <p>Formulieren H10</p>
+    </div>
+</div>
+
+</div>
+  <div class="header">
+    <img class="img" src="Designer.png" alt="pfp">
+       <div class="tekst">
+        <h1>Jessy Vader</h1>
+        <p>MBO Student Software Development</p>
+       </div>
+        
+    </div>
+</div>
+
+    
+</body>
+</html>

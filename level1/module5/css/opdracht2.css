@@ -1,0 +1,21 @@
+span{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#special{
+    background-color: yellow;
+}
+
+.alert{
+    border-style: solid;
+    border-color: gray;
+    border-width: 1px;
+}
+
+.alert.stop{
+    background-color: red;
+}
+
+.alert.go{
+    background-color: green;
+}

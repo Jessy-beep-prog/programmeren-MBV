@@ -1,0 +1,35 @@
+.btn-start {
+    border: 1px solid black;
+  border-radius: 10px;
+  width: 100px;
+  height: 20px;
+  text-align: center;
+  background-color: green;
+}
+
+.btn-stop {
+    border: 1px solid black;
+  border-radius: 10px;
+  width: 100px;
+  height: 20px;
+  text-align: center;
+  background-color: red;
+}
+
+.btn-danger{
+    border: 1px solid black;
+  border-radius: 10px;
+  width: 100px;
+  height: 20px;
+  text-align: center;
+  background-color: yellow;
+}
+
+.btn-complete{
+    border: 1px solid black;
+  border-radius: 10px;
+  width: 100px;
+  height: 20px;
+  text-align: center;
+  background-color: gray;
+}

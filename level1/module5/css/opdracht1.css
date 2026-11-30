@@ -1,0 +1,15 @@
+span{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: red;
+}
+
+h2{
+    background-color: blue; color: #fff
+}
+
+span{
+    font-size: 200%;
+}
