@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <pre id="uitvoer"></pre>
+
+    <script>
+        const n = 5;
+        let resultaat = "";
+
+        // Bovenste helft + middelste regel
+        for (let i = 1; i <= n; i++) {
+            for (let p = 0; p < n - i; p++) {
+                resultaat += " ";
+            }
+            for (let k = 0; k < 2 * i - 1; k++) {
+                resultaat += "*";
+            }
+            resultaat += "\n";
+        }
+
+        // Onderste helft
+        for (let i = n - 1; i >= 1; i--) {
+            for (let s = 0; s < n - i; s++) {
+                resultaat += " ";
+            }
+            for (let k = 0; k < 2 * i - 1; k++) {
+                resultaat += "*";
+            }
+            resultaat += "\n";
+        }
+
+        document.getElementById("uitvoer").textContent = resultaat;
+    </script>
+
+</body>
+
+</html>
